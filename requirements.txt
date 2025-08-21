@@ -1,0 +1,8 @@
+numpy
+librosa
+tensorflow
+matplotlib
+sounddevice
+scipy
+torch
+speechbrain

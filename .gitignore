@@ -1,0 +1,4 @@
+__pycache__/
+model/*.h5
+model/*.keras
+*.wav
